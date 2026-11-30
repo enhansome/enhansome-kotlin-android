@@ -225,7 +225,7 @@
                 "open_issues": 86,
                 "owner": "android",
                 "repo": "android-ktx",
-                "stars": 7405,
+                "stars": 7404,
                 "topics": [
                   "android",
                   "kotlin",
@@ -923,7 +923,7 @@
                 "open_issues": 79,
                 "owner": "InsertKoinIO",
                 "repo": "koin",
-                "stars": 10028,
+                "stars": 10029,
                 "topics": [
                   "android",
                   "compose-multiplatform",
@@ -956,7 +956,7 @@
                 "open_issues": 79,
                 "owner": "InsertKoinIO",
                 "repo": "koin",
-                "stars": 10028,
+                "stars": 10029,
                 "topics": [
                   "android",
                   "compose-multiplatform",
@@ -1082,7 +1082,7 @@
                 "open_issues": 0,
                 "owner": "chibatching",
                 "repo": "Kotpref",
-                "stars": 693,
+                "stars": 692,
                 "topics": [
                   "android",
                   "kotlin",
@@ -1361,7 +1361,7 @@
                 "open_issues": 47,
                 "owner": "ssseasonnn",
                 "repo": "RxDownload",
-                "stars": 4104,
+                "stars": 4103,
                 "topics": [
                   "kotlin",
                   "rxdownload",
@@ -1490,11 +1490,11 @@
                 "id": 71729669,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T21:13:57Z",
-                "open_issues": 168,
+                "last_commit": "2026-11-30T03:03:02Z",
+                "open_issues": 169,
                 "owner": "detekt",
                 "repo": "detekt",
-                "stars": 7125,
+                "stars": 7126,
                 "topics": [
                   "analysis",
                   "code-quality",
@@ -1808,7 +1808,7 @@
             "open_issues": 78,
             "owner": "shadowsocks",
             "repo": "shadowsocks-android",
-            "stars": 36862,
+            "stars": 36864,
             "topics": [
               "android",
               "shadowsocks"
@@ -1832,7 +1832,7 @@
             "open_issues": 0,
             "owner": "chrisbanes",
             "repo": "tivi",
-            "stars": 6711,
+            "stars": 6710,
             "topics": [
               "android-application",
               "jetpack-compose",
@@ -1860,7 +1860,7 @@
             "open_issues": 382,
             "owner": "SimpleMobileTools",
             "repo": "Simple-Gallery",
-            "stars": 4034,
+            "stars": 4033,
             "topics": [
               "android",
               "android-development",
@@ -1928,7 +1928,7 @@
             "open_issues": 307,
             "owner": "SimpleMobileTools",
             "repo": "Simple-Calendar",
-            "stars": 3652,
+            "stars": 3650,
             "topics": [
               "android",
               "android-development",
@@ -1952,11 +1952,11 @@
             "id": 22558387,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T19:17:26Z",
+            "last_commit": "2026-11-29T13:12:52Z",
             "open_issues": 6,
             "owner": "PaulWoitaschek",
             "repo": "Voice",
-            "stars": 3322,
+            "stars": 3326,
             "topics": [
               "android",
               "audiobook-player",
@@ -2175,7 +2175,7 @@
             "open_issues": 106,
             "owner": "SimpleMobileTools",
             "repo": "Simple-File-Manager",
-            "stars": 1584,
+            "stars": 1583,
             "topics": [
               "android",
               "android-development",
@@ -2324,7 +2324,7 @@
             "open_issues": 72,
             "owner": "SimpleMobileTools",
             "repo": "Simple-Notes",
-            "stars": 874,
+            "stars": 873,
             "topics": [
               "android",
               "android-development",
@@ -2405,7 +2405,7 @@
             "open_issues": 52,
             "owner": "SimpleMobileTools",
             "repo": "Simple-Camera",
-            "stars": 807,
+            "stars": 806,
             "topics": [
               "android",
               "camera",
@@ -2647,7 +2647,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:06:10.788Z",
+    "last_updated": "2026-11-30T03:32:58.819Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔥📱收集利用 Kotlin 进行 Android 开发的开源库，扩展，工具，开源项目，资料等高质量资源",
